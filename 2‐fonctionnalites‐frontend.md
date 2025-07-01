@@ -2,12 +2,12 @@
 
 ## ✅ Fonctionnalités terminées
 
-| Fonctionnalité              | Composant(s)             | État  | Testé | Lien commit/PR |
-|----------------------------|--------------------------|-------|-------|----------------|
-| Formulaire de connexion    | `LoginFormComponent`     | ✅     | ✅     | [à compléter]  |
-| Modale d'inscription       | `SignupModalComponent`   | ✅     | ✅     | [à compléter]  |
-| Redirection après connexion| `AuthService`, `Router`  | ✅     | ✅     | [à compléter]  |
-| Affichage d’erreurs        | `errorMessage`, Validators | ✅   | ✅     | [à compléter]  |
+| Fonctionnalité              | Composant(s)             | État  | Testé | 
+|----------------------------|--------------------------|-------|-------|
+| Formulaire de connexion    | `LoginFormComponent`     | ✅     | ✅     | 
+| Modale d'inscription       | `SignupModalComponent`   | ✅     | ✅     | 
+| Redirection après connexion| `AuthService`, `Router`  | ✅     | ✅     | 
+| Affichage d’erreurs        | `errorMessage`, Validators | ✅   | ✅     | 
 
 ---
 
