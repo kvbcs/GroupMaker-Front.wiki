@@ -14,7 +14,7 @@ Créer une application web pour générer des groupes de travail de manière int
 ## 🔧 Technologies utilisées
 - Frontend : Angular 18, TypeScript, SCSS, Tests unitaires (Jasmine/Karma)
 - Backend : [à compléter par l’équipe backend] ✏️
-- Base de données : [à compléter par l’équipe backend] ✏️
+- Backend : PHP avec Symfony et base de données : MySQL
 - Outils : GitLab, Git, VS Code, CI/CD (à préciser)
 
 ---
