@@ -24,7 +24,7 @@ Créer une application web pour générer des groupes de travail de manière int
 1 - [Présentation du projet](1‐presentation)
 2 - [Fonctionnalités frontend](2‐fonctionnalites‐frontend)
 3 - [Tests unitaires](3‐tests)
-4 - [Structure du frontend](4 ‐ Structure du frontend)
+4 - [Structure du frontend](4‐Structure du frontend)
 5 - [Détails techniques](5‐details‐techniques)
 5bis - [Modèles de données](5bis-modeles-donnees)
 6 - [Équipe & gestion de projet](6‐equipe‐gestion-projet) ✏️
