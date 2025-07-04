@@ -1,4 +1,4 @@
-## 🧩 Formulaires réactifs
+## 🧩 **Formulaires réactifs**
 
 
 this.loginForm = this.fb.group({
@@ -6,13 +6,13 @@ this.loginForm = this.fb.group({
   password: ['', [Validators.required]]
 });
 
-🔁 EventEmitter et Output
+🔁** EventEmitter et Output**
 Permet la communication enfant → parent :
 
 
 @Output() openSignup = new EventEmitter<void>();
 
-🔐 Authentification
+🔐 **Authentification**
 
 
 this.authService.login(email, password).subscribe({
@@ -20,17 +20,17 @@ this.authService.login(email, password).subscribe({
   error: (err) => this.errorMessage = 'Connexion échouée'
 });
 
-🔄 Services
+🔄 **Services**
 
 constructor(private authService: AuthService) {}
 👉 Utilise l’injection de dépendance (DI) d’Angular.
 
-📡 Appel API
+📡 **Appel API**
 
 this.http.post(`${API_URL}/login`, { email, password });
 [API_URL] : à préciser par l’équipe backend ✏️
 
-🧩 Formulaires réactifs
+🧩 **Formulaires réactifs**
 Création d’un formulaire réactif via FormBuilder :
 
 ts
@@ -40,7 +40,7 @@ this.loginForm = this.fb.group({
   email: ['', [Validators.required, Validators.email]],
   password: ['', [Validators.required]]
 });
-✅ Avantages :
+✅ Avantages : 
 
 Validation en temps réel
 
@@ -48,7 +48,7 @@ Récupération simple des valeurs via .value
 
 Intégration facile avec les services (onSubmit → appel API)
 
-🔁 EventEmitter et @Output()
+🔁 **EventEmitter et @Output()**
 Permet la communication composant enfant → composant parent :
 
 ts
@@ -74,7 +74,7 @@ this.authService.login(email, password).subscribe({
   next: () => this.router.navigate(['/dashboard']),
   error: (err) => this.errorMessage = 'Connexion échouée'
 });
-🧠 Gestion dans AuthService :
+🧠** Gestion dans AuthService :**
 
 Appel API POST /login
 
