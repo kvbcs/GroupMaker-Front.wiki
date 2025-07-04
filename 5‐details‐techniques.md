@@ -82,7 +82,7 @@ Stockage du token JWT dans localStorage
 
 Possibilité de créer un guard (AuthGuard) pour sécuriser les routes
 
-🔄 Services Angular
+🔄 **Services Angular**
 Les services sont injectés grâce au système de dépendance (DI) d’Angular :
 
 ts
@@ -97,7 +97,7 @@ Gestion centralisée des appels API
 
 Logique métier encapsulée
 
-📡 Appels API
+📡 **Appels API**
 Exemple d'appel pour se connecter :
 
 ts
