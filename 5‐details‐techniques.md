@@ -6,13 +6,13 @@ this.loginForm = this.fb.group({
   password: ['', [Validators.required]]
 });
 
-🔁** EventEmitter et Output**
+## 🔁** EventEmitter et Output**
 Permet la communication enfant → parent :
 
 
 @Output() openSignup = new EventEmitter<void>();
 
-🔐 **Authentification**
+## 🔐 **Authentification**
 
 
 this.authService.login(email, password).subscribe({
@@ -20,17 +20,17 @@ this.authService.login(email, password).subscribe({
   error: (err) => this.errorMessage = 'Connexion échouée'
 });
 
-🔄 **Services**
+## 🔄 **Services**
 
 constructor(private authService: AuthService) {}
 👉 Utilise l’injection de dépendance (DI) d’Angular.
 
-📡 **Appel API**
+## 📡 **Appel API**
 
 this.http.post(`${API_URL}/login`, { email, password });
 [API_URL] : à préciser par l’équipe backend ✏️
 
-🧩 **Formulaires réactifs**
+## 🧩 **Formulaires réactifs**
 Création d’un formulaire réactif via FormBuilder :
 
 ts
@@ -48,7 +48,7 @@ Récupération simple des valeurs via .value
 
 Intégration facile avec les services (onSubmit → appel API)
 
-🔁 **EventEmitter et @Output()**
+## 🔁 **EventEmitter et @Output()**
 Permet la communication composant enfant → composant parent :
 
 ts
@@ -64,7 +64,8 @@ html
 Copier
 Modifier
 <app-login-form (openSignup)="openSignupModal()"></app-login-form>
-🔐 Authentification
+
+## 🔐 **Authentification**
 Appel de l’API pour se connecter :
 
 ts
@@ -74,7 +75,8 @@ this.authService.login(email, password).subscribe({
   next: () => this.router.navigate(['/dashboard']),
   error: (err) => this.errorMessage = 'Connexion échouée'
 });
-🧠** Gestion dans AuthService :**
+
+## 🧠** Gestion dans AuthService :**
 
 Appel API POST /login
 
@@ -82,7 +84,7 @@ Stockage du token JWT dans localStorage
 
 Possibilité de créer un guard (AuthGuard) pour sécuriser les routes
 
-🔄 **Services Angular**
+## 🔄 **Services Angular**
 Les services sont injectés grâce au système de dépendance (DI) d’Angular :
 
 ts
@@ -97,7 +99,7 @@ Gestion centralisée des appels API
 
 Logique métier encapsulée
 
-📡 **Appels API**
+## 📡 **Appels API**
 Exemple d'appel pour se connecter :
 
 ts
@@ -116,7 +118,7 @@ Les routes exactes sont définies par l’équipe backend
 On peut ajouter un HttpInterceptor pour injecter automatiquement le token
 
 ✏️ À personnaliser avec l’équipe backend
-🔑 Format du token retourné à la connexion ?
+🔑 Format du token retourné à la connexion 
 
 📬 URL de l’API (http://localhost:3000/api/... ou autre)
 
