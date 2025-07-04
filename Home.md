@@ -29,9 +29,8 @@ Créer une application web pour générer des groupes de travail de manière int
 5bis - [Modèles de données](5bis-modeles-donnees)
 6 - [Équipe & gestion de projet](6‐equipe‐gestion-projet) ✏️
 7 - [Déploiement](7‐deploiement) ✏️
-8 - [Retours d’expérience](8‐retours-experience) ✏️
-9 - [Sécurité de l'application](9-securite) 🛡️
-10 - [Architecture & CI/CD](10-architecture)
+8 - [Sécurité de l'application](9-securite) 🛡️
+9 - [Architecture & CI/CD](10-architecture)
 
 
 
