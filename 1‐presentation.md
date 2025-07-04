@@ -23,14 +23,26 @@ Formateurs, coordinateurs pédagogiques, ou toute personne encadrant des promoti
 | Côté | Technologies |
 |------|--------------|
 | Frontend | Angular 18+, TypeScript, SCSS |
-| Backend | [À compléter par l’équipe backend] ✏️ |
-| Base de données | [À compléter par l’équipe backend] ✏️ |
+| Backend | PHP, Symfony |
+| Base de données | MySQL |
 
 ---
 
 ## 🧱 Environnement de travail
 
-- IDE : VS Code
-- Versioning : Git + GitLab
-- Méthodologie : Git Flow allégé + branches par composants
+- **IDE** : Visual Studio Code
+- **Versioning** : Git avec GitLab
+- **Workflow** : Git Flow allégé (`main`, `dev`, branches par feature)
+- **Méthodologie** : Agile simplifiée (daily meeting, Trello, revues de code)
+- **Tests** :
+  - Front : Jasmine + Karma
+  - Back : PHPUnit
+
+### 🔒 Sécurité
+
+- Authentification par JWT (via cookies HttpOnly)
+- Gestion des rôles (user, admin)
+- Protection CORS, validation stricte des entrées, logs d’erreurs
+
+---
 
