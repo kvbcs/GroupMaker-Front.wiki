@@ -20,12 +20,10 @@
 
 ## 🚧 Fonctionnalités en cours ou prévues
 
-| Fonctionnalité                 | Responsable        | État             | Notes                                    |
-|-------------------------------|--------------------|------------------|------------------------------------------|
-| Génération de groupes         | [nom] ✏️           | ⚠️ En cours (bugs) | Bug à corriger avant validation finale   |
-| Historique des groupes        | [nom] ✏️           | À faire          | Tirages validés enregistrés              |
-| Gestion des listes (CRUD)     | [nom] ✏️           | En cours         | Interface presque finalisée              |
-| Partage de liste              | [nom] ✏️           | ❌ Non fait       | API + interface à implémenter            |
-| Ré-acceptation des CGU        | [nom] ✏️           | ❌ Non fait       | Tous les 13 mois, gestion côté front     |
-
----
+| Fonctionnalité                 | Responsable        | État   | 
+|-------------------------------|--------------------|---------|
+| Génération de groupes         | [nom] ✏️           | ✅     | 
+| Historique des groupes        | [nom] ✏️           | ✅     | 
+| Gestion des listes (CRUD)     | [nom] ✏️           | ✅     | 
+| Partage de liste              | [nom] ✏️           | ✅     | 
+| Ré-acceptation des CGU        | [nom] ✏️           | ✅     | 
